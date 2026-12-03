@@ -1275,9 +1275,9 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/agent-browser.git",
       "skillPath": "skill-data/core/SKILL.md",
-      "skillFolderHash": "1aa0787f778405bbbf063da04edc393e4812b303",
+      "skillFolderHash": "238539f7c3ef729d2e8403ef75cad7936cf47a4a",
       "installedAt": "2026-06-09T19:25:40.383Z",
-      "updatedAt": "2026-12-02T02:42:09.218Z"
+      "updatedAt": "2026-12-03T07:31:33.176Z"
     },
     "dogfood": {
       "source": "vercel-labs/agent-browser",
@@ -8801,9 +8801,9 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/max-sixty/worktrunk.git",
       "skillPath": "skills/worktrunk/SKILL.md",
-      "skillFolderHash": "c48a1bbf82f24d128868706da61eabd54b925067",
+      "skillFolderHash": "805bc61ccd755bca8f83fa22c514a8f2fcc665ba",
       "installedAt": "2026-08-13T09:15:09.693Z",
-      "updatedAt": "2026-11-30T19:20:59.021Z"
+      "updatedAt": "2026-12-03T07:31:51.673Z"
     },
     "ast-grep": {
       "source": "ast-grep/agent-skill",
@@ -8828,9 +8828,9 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/github/gh-aw.git",
       "skillPath": ".github/skills/agentic-workflows/SKILL.md",
-      "skillFolderHash": "7722357a277ab8af3aa0fa263441537a0cc96c17",
+      "skillFolderHash": "8600543503626b30bd3d67168de3aeacfb0677f0",
       "installedAt": "2026-08-17T03:21:27.911Z",
-      "updatedAt": "2026-12-02T02:42:37.805Z"
+      "updatedAt": "2026-12-03T07:32:04.620Z"
     },
     "reverse-skill-router": {
       "source": "zhaoxuya520/reverse-skill",
@@ -9573,9 +9573,9 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/prisma/skills.git",
       "skillPath": "prisma-cli/SKILL.md",
-      "skillFolderHash": "37a9dc27a301a78cc86668ca480c36b350842ec5",
+      "skillFolderHash": "75e6987b6906749c1b7aec84b39e2fc90c7e8ca5",
       "installedAt": "2026-08-23T17:16:28.721Z",
-      "updatedAt": "2026-10-10T12:50:24.446Z"
+      "updatedAt": "2026-12-03T07:32:06.710Z"
     },
     "prisma-client-api": {
       "source": "prisma/skills",
@@ -10382,9 +10382,9 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/apollographql/skills.git",
       "skillPath": "skills/apollo-mcp-server/SKILL.md",
-      "skillFolderHash": "a85721810d1a6ff6e309bf26a3c843678b819ef8",
+      "skillFolderHash": "65b5133a7e6ebeb3ff7b64e36653efce29f0894e",
       "installedAt": "2026-08-23T17:17:21.658Z",
-      "updatedAt": "2026-11-28T15:37:12.178Z"
+      "updatedAt": "2026-12-03T07:32:08.540Z"
     },
     "apollo-router": {
       "source": "apollographql/skills",
@@ -11320,9 +11320,9 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/browser-use/browser-use.git",
       "skillPath": "skills/browser-use/SKILL.md",
-      "skillFolderHash": "b770dd69eada81958fe5d6671739908533de02ed",
+      "skillFolderHash": "ea2f416a6428098f4d0039047ccdb9a8e5e0c488",
       "installedAt": "2026-08-23T17:22:58.895Z",
-      "updatedAt": "2026-11-18T15:46:12.079Z"
+      "updatedAt": "2026-12-03T07:32:17.993Z"
     },
     "remote-browser": {
       "source": "browser-use/browser-use",
@@ -11988,9 +11988,9 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/docker/skills.git",
       "skillPath": "skills/docker-agent-deploy/SKILL.md",
-      "skillFolderHash": "1f677d1dc9d4314d82165c0844dd2817b4b7c2e4",
+      "skillFolderHash": "a9b75db9206f60bdc6aa90ccf82397c5cf0372e8",
       "installedAt": "2026-09-25T17:57:41.715Z",
-      "updatedAt": "2026-11-13T14:40:29.207Z"
+      "updatedAt": "2026-12-03T07:32:22.508Z"
     },
     "docker-agent-run": {
       "source": "docker/skills",
@@ -12006,18 +12006,18 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/docker/skills.git",
       "skillPath": "skills/docker-build-strategies/SKILL.md",
-      "skillFolderHash": "a239f1f476a9fc06affba5aa37a28a2f2717e563",
+      "skillFolderHash": "0f4f95fd7acfc9de748be5440a65bb5869233e71",
       "installedAt": "2026-09-25T17:57:41.727Z",
-      "updatedAt": "2026-11-13T14:40:31.435Z"
+      "updatedAt": "2026-12-03T07:32:23.993Z"
     },
     "docker-compose-patterns": {
       "source": "docker/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/docker/skills.git",
       "skillPath": "skills/docker-compose-patterns/SKILL.md",
-      "skillFolderHash": "5ab49d41419c84de9d528d8cc4d16d341831126a",
+      "skillFolderHash": "0a7f9c79022e84d01f91e8391997d5f8dc6b6700",
       "installedAt": "2026-09-25T17:57:41.733Z",
-      "updatedAt": "2026-11-13T14:40:32.867Z"
+      "updatedAt": "2026-12-03T07:32:25.522Z"
     },
     "docker-destructive-guardrails": {
       "source": "docker/skills",
@@ -12033,9 +12033,9 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/docker/skills.git",
       "skillPath": "skills/docker-project-foundations/SKILL.md",
-      "skillFolderHash": "fda46daf459b9a6eb13795e3d869d9dbb983f103",
+      "skillFolderHash": "49f44d7c6478f04a535fe969d33a3a432aa5f9ba",
       "installedAt": "2026-09-25T17:57:41.746Z",
-      "updatedAt": "2026-11-13T14:40:35.045Z"
+      "updatedAt": "2026-12-03T07:32:27.212Z"
     },
     "docker-sandboxes-env": {
       "source": "docker/skills",
@@ -12051,9 +12051,9 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/docker/skills.git",
       "skillPath": "skills/docker-sandboxes-kits/SKILL.md",
-      "skillFolderHash": "0af0b9399368a93e24b80620bff0b41fe6960652",
+      "skillFolderHash": "e680a50458405ceb21603761c39dfc9e30073df0",
       "installedAt": "2026-09-25T17:57:41.755Z",
-      "updatedAt": "2026-11-13T14:40:36.566Z"
+      "updatedAt": "2026-12-03T07:32:28.968Z"
     },
     "docker-sandboxes-lifecycle": {
       "source": "docker/skills",
@@ -12069,9 +12069,9 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/docker/skills.git",
       "skillPath": "skills/docker-sandboxes-network-credentials/SKILL.md",
-      "skillFolderHash": "4457a184caac35e568357ce282b6f1f90af8873b",
+      "skillFolderHash": "99746dfc48142cd79337f68b86fafe62c642b9c4",
       "installedAt": "2026-09-25T17:57:41.770Z",
-      "updatedAt": "2026-11-13T14:40:38.531Z"
+      "updatedAt": "2026-12-03T07:32:30.391Z"
     }
   },
   "dismissed": {

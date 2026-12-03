@@ -6,9 +6,9 @@
   "nodes": 2221,
   "edges": 15743,
   "generic_names_blocked": 32,
-  "tier1_edges": 4686,
+  "tier1_edges": 4685,
   "tier2_edges": 725,
-  "alias_edges": 4460,
+  "alias_edges": 4461,
   "discipline_edges": 599,
   "ambiguous_aliases": 34,
   "artifact_edges": 519,
@@ -37392,15 +37392,6 @@
   {
    "src": "apollo-mcp-server",
    "rel": "references",
-   "dst": "protobuf",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "protobuf named in apollo-mcp-server/SKILL.md body",
-   "status": "accepted"
-  },
-  {
-   "src": "apollo-mcp-server",
-   "rel": "references",
    "dst": "rover",
    "weight": 1,
    "provenance": "EXTRACTED",
@@ -46081,6 +46072,15 @@
    "weight": 1,
    "provenance": "EXTRACTED",
    "justification": "browser-use named in verification/SKILL.md body",
+   "status": "accepted"
+  },
+  {
+   "src": "browser-use",
+   "rel": "references",
+   "dst": "worktrunk",
+   "weight": 1,
+   "provenance": "EXTRACTED",
+   "justification": "curated alias of worktrunk appears in browser-use/SKILL.md",
    "status": "accepted"
   },
   {
@@ -128211,15 +128211,6 @@
   {
    "src": "protobuf",
    "rel": "references",
-   "dst": "apollo-mcp-server",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "protobuf named in apollo-mcp-server/SKILL.md body",
-   "status": "accepted"
-  },
-  {
-   "src": "protobuf",
-   "rel": "references",
    "dst": "code-review",
    "weight": 1,
    "provenance": "EXTRACTED",
@@ -171865,6 +171856,15 @@
    "weight": 1,
    "provenance": "EXTRACTED",
    "justification": "domain from vault/notes layout",
+   "status": "accepted"
+  },
+  {
+   "src": "worktrunk",
+   "rel": "references",
+   "dst": "browser-use",
+   "weight": 1,
+   "provenance": "EXTRACTED",
+   "justification": "curated alias of worktrunk appears in browser-use/SKILL.md",
    "status": "accepted"
   },
   {
