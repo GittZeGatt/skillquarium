@@ -21,7 +21,7 @@ created: 2026-07-21
 ## Related skills
 
 - [crap-score](../../notes/dotnet-development/crap-score.md) — Calculates CRAP (Change Risk Anti-Patterns) for a named .NET method, class, or file
-- [run-tests](../../notes/dotnet-development/run-tests.md) — Use before running .NET tests or answering with a test command or flags
+- [run-tests](../../notes/dotnet-development/run-tests.md) — Chooses .NET test commands when running tests is the task
 - [test-anti-patterns](../../notes/dotnet-development/test-anti-patterns.md) — Audit a test file or suite; produce a severity-ranked diagnostic report
 
 %% ---8<--- personal notes below are preserved on re-run ---8<--- %%

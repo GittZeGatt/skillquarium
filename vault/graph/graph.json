@@ -4,14 +4,14 @@
   "skills": 2148,
   "expert_profiles": 503,
   "nodes": 2221,
-  "edges": 15743,
+  "edges": 15744,
   "generic_names_blocked": 32,
-  "tier1_edges": 4685,
+  "tier1_edges": 4682,
   "tier2_edges": 725,
-  "alias_edges": 4461,
+  "alias_edges": 4460,
   "discipline_edges": 599,
   "ambiguous_aliases": 34,
-  "artifact_edges": 519,
+  "artifact_edges": 520,
   "asserted_edges": 0,
   "recipes": 7,
   "observations": 0,
@@ -20,7 +20,7 @@
   "orphan_count": 122,
   "orphan_rate": 0.0568,
   "by_provenance": {
-   "EXTRACTED": 14957,
+   "EXTRACTED": 14958,
    "ASSERTED": 668,
    "INFERRED": 118
   },
@@ -28,7 +28,7 @@
    "in_domain": 2148,
    "references": 12290,
    "in_discipline": 599,
-   "touches": 519,
+   "touches": 520,
    "has_step": 69,
    "co_occurs_with": 96,
    "chains_to": 22
@@ -1173,7 +1173,7 @@
    "id": "apollo-router",
    "type": "Skill",
    "label": "apollo-router",
-   "description": "> Version-aware guide for configuring and running Apollo Router for federated GraphQL supergraphs. Generates correct YAML for both Router v1.x and v2.x. Use this skill when: (1) setting up Apollo Router to run a supergraph, (2) configuring routing, headers, or CORS, (3) implementing custom plugins (Rhai scripts or coprocessors), (4) configuring telemetry (tracing, metrics, logging), (5) troubleshooting Router performance or connectivity issues, (6) securing the graph with JWT, declarative field-level authorization directives, or persisted-query safelisting, (7) managing router.yaml as version-controlled config with CI/CD validation, (8) configuring demand control (cost-based query protection with @cost/@listSize directives).",
+   "description": "> Version-aware guide for configuring and running Apollo Router for federated GraphQL supergraphs. Generates correct YAML for both Router v1.x and v2.x. Use this skill when: (1) setting up Apollo Router to run a supergraph, (2) configuring routing, headers, or CORS, (3) implementing custom plugins (Rhai scripts or coprocessors), (4) configuring telemetry (tracing, metrics, logging), (5) troubleshooting Router performance or connectivity issues, (6) securing the graph with JWT, declarative field-level authorization directives, persisted-query safelisting, or header masking, (7) managing router.yaml as version-controlled config with CI/CD validation, (8) configuring demand control (cost-based query protection with @cost/@listSize directives).",
    "source": "skills/apollo-router/SKILL.md",
    "aliases": [
     "apollo router"
@@ -6380,7 +6380,7 @@
    "id": "create-blazor-project",
    "type": "Skill",
    "label": "create-blazor-project",
-   "description": "> Create a new ASP.NET Core web application or web site using Blazor. USE FOR: creating a new Blazor web app, scaffolding a new web project, starting a new web site, choosing render modes (Static SSR, Interactive Server, Interactive WebAssembly, Auto), running dotnet new blazor with the right options, setting up initial project structure. DO NOT USE FOR: adding features to existing projects, changing how an existing app renders, or component authoring (use author-component).",
+   "description": "> Create a new ASP.NET Core web application or web site using Blazor. USE FOR: creating a new Blazor web app, scaffolding a new web project, starting a new web site, choosing render modes (Static SSR, Interactive Server, Interactive WebAssembly, Auto), running dotnet new blazor with the right options, setting up initial project structure. DO NOT USE FOR: adding Aspire to an existing app (use add-aspire-to-blazor), adding features to existing projects, changing how an existing app renders, or component authoring (use author-component).",
    "source": "skills/create-blazor-project/SKILL.md",
    "aliases": [
     "create blazor project"
@@ -7006,7 +7006,7 @@
    "id": "databricks-dabs",
    "type": "Skill",
    "label": "databricks-dabs",
-   "description": "Create, configure, validate, deploy, run, and manage Declarative Automation Bundles (DABs, formerly Databricks Asset Bundles). Use when working with Databricks resources via DABs including dashboards, jobs, pipelines, alerts, volumes, and apps. Use whenever you read or edit a databricks.yml, or fix bundle validate or deploy errors (for example resource name conflicts between users in a shared workspace).",
+   "description": "Create, configure, validate, deploy, run, and manage Declarative Automation Bundles (DABs, formerly Databricks Asset Bundles). Use when working with Databricks resources via DABs including dashboards, jobs, pipelines, alerts, volumes, and apps. Use whenever you read or edit a databricks.yml or a job, pipeline, or app it defines (job parameters and dynamic value references such as `{{job.start_time}}`, run_as, libraries and private wheels, lifecycle settings), or fix bundle validate or deploy errors (for example resource name conflicts between users in a shared workspace).",
    "source": "skills/databricks-dabs/SKILL.md",
    "aliases": [
     "dabs",
@@ -7218,7 +7218,7 @@
    "id": "databricks-pipelines",
    "type": "Skill",
    "label": "databricks-pipelines",
-   "description": "Spark Declarative Pipelines (formerly DLT) in Python or SQL: streaming tables, materialized views, expectations, Auto CDC, Auto Loader, and pipeline settings. Also covers continuous mode, run-as, parameters, rewind, views, sinks and ForEachBatch, append flows, pipeline setup, migrating from legacy DLT, cluster keys, streaming state, and dedup or windowed aggregations. Also file ingestion from volumes, cloud storage, SFTP, Google Drive, SharePoint or OneDrive and document parsing; debugging failed, slow, or flaky updates from the update history; and migrating dbt or Informatica projects to SDP.",
+   "description": "Spark Declarative Pipelines (formerly DLT) in Python or SQL: streaming tables, materialized views, expectations, Auto CDC, Auto Loader, and pipeline settings. Also covers continuous mode, run-as, parameters, rewind, views, sinks and ForEachBatch, append flows, pipeline setup, migrating from legacy DLT, cluster keys, streaming state, and dedup or windowed aggregations. Also file ingestion from volumes, cloud storage, SFTP, Google Drive, SharePoint or OneDrive and document parsing; debugging failed, slow, or flaky updates from the update history; migrating dbt or Informatica projects to SDP; authoring community connectors; and Python unit testing and notebook refactoring.",
    "source": "skills/databricks-pipelines/SKILL.md",
    "aliases": [
     "databricks pipelines"
@@ -10361,7 +10361,7 @@
    "id": "fetch-and-send-data",
    "type": "Skill",
    "label": "fetch-and-send-data",
-   "description": "Call APIs, load data into components, and handle the async lifecycle in Blazor. USE FOR fetching data from a backend, submitting data to an API, displaying loading/error states, registering HttpClient, building service abstractions for Auto/WebAssembly render modes. DO NOT USE for form validation (see collect-user-input), prerendering persistence (see support-prerendering), or project scaffolding (see create-blazor-project).",
+   "description": ">- Implement API calls and async request lifecycles in Blazor components. DO NOT USE FOR: EditForm field validation, ValidationMessageStore, or showing and clearing field errors such as duplicate email (use collect-user-input), even when an existing API or submission handler supplies the error. USE FOR: fetching or submitting data when the request itself needs work, cancellation, loading and retry states, HttpClient registration, and shared API client abstractions for server and WebAssembly execution. Also exclude Aspire orchestration, service discovery, same-origin proxying, and browser telemetry integration (use add-aspire-to-blazor), prerendering persistence (use support-prerendering), and scaffolding (use create-blazor-project).",
    "source": "skills/fetch-and-send-data/SKILL.md",
    "aliases": [
     "fetch and send data"
@@ -25540,7 +25540,7 @@
    "id": "run-tests",
    "type": "Skill",
    "label": "run-tests",
-   "description": "> Use before running .NET tests or answering with a test command or flags. Trigger on \"run the tests\", \"exact dotnet test command\", one test/class/category/trait/target framework, combined filters, `--filter-query`, `--no-build`, `--diag`, diagnostic logs, TRX, coverage collection, crash/hang dumps, filter errors, or unrecognized options. Chooses repository-compatible classic, VSTest, bridged MTP, or native MTP syntax for MSTest/xUnit/NUnit/TUnit. DO NOT USE for platform identification alone (platform-detection), writing or debugging test code, interpreting an existing coverage report, CI investigation, migration, or a persistent hot reload/watch loop.",
+   "description": ">- Chooses .NET test commands when running tests is the task. For routine reproduction and verification during application fixes, use the usual repo command or `dotnet test`; choosing your own filter does not by itself warrant loading this skill. Use when asked for exact commands, subsets or flags (TFM, traits, TRX, coverage, diagnostics, dumps), or when execution needs runner-specific help: classic net4x/packages.config, VSTest vs. bridged or native MTP, repo overlays, rejected options or unexplained zero tests. Not for detection alone, writing tests, coverage analysis, migration, or hot-reload.",
    "source": "skills/run-tests/SKILL.md",
    "aliases": [
     "run tests"
@@ -49720,6 +49720,15 @@
    "status": "accepted"
   },
   {
+   "src": "check-pr",
+   "rel": "references",
+   "dst": "setup-matt-pocock-skills",
+   "weight": 1,
+   "provenance": "EXTRACTED",
+   "justification": "curated alias of check-pr appears in setup-matt-pocock-skills/SKILL.md",
+   "status": "accepted"
+  },
+  {
    "src": "chembl-skill",
    "rel": "in_domain",
    "dst": "domain:drug-discovery-chem",
@@ -58407,6 +58416,15 @@
   {
    "src": "coverage-analysis",
    "rel": "references",
+   "dst": "run-tests",
+   "weight": 1,
+   "provenance": "EXTRACTED",
+   "justification": "coverage-analysis named in run-tests/SKILL.md body",
+   "status": "accepted"
+  },
+  {
+   "src": "coverage-analysis",
+   "rel": "references",
    "dst": "test-anti-patterns",
    "weight": 1,
    "provenance": "EXTRACTED",
@@ -60558,19 +60576,10 @@
   {
    "src": "databricks-apps",
    "rel": "references",
-   "dst": "databricks-data-discovery",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "databricks-data-discovery named in databricks-apps/SKILL.md body",
-   "status": "accepted"
-  },
-  {
-   "src": "databricks-apps",
-   "rel": "references",
    "dst": "databricks-lakebase",
    "weight": 1,
    "provenance": "EXTRACTED",
-   "justification": "databricks-lakebase named in databricks-apps/SKILL.md body",
+   "justification": "databricks-apps named in databricks-lakebase/SKILL.md body",
    "status": "accepted"
   },
   {
@@ -61038,7 +61047,7 @@
    "dst": "databricks-jobs",
    "weight": 1,
    "provenance": "EXTRACTED",
-   "justification": "curated alias of databricks-dabs appears in databricks-jobs/SKILL.md",
+   "justification": "databricks-jobs named in databricks-dabs/SKILL.md body",
    "status": "accepted"
   },
   {
@@ -61057,15 +61066,6 @@
    "weight": 1,
    "provenance": "EXTRACTED",
    "justification": "domain from vault/notes layout",
-   "status": "accepted"
-  },
-  {
-   "src": "databricks-data-discovery",
-   "rel": "references",
-   "dst": "databricks-apps",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "databricks-data-discovery named in databricks-apps/SKILL.md body",
    "status": "accepted"
   },
   {
@@ -61434,7 +61434,7 @@
    "dst": "databricks-dabs",
    "weight": 1,
    "provenance": "EXTRACTED",
-   "justification": "curated alias of databricks-dabs appears in databricks-jobs/SKILL.md",
+   "justification": "databricks-jobs named in databricks-dabs/SKILL.md body",
    "status": "accepted"
   },
   {
@@ -61479,7 +61479,7 @@
    "dst": "databricks-apps",
    "weight": 1,
    "provenance": "EXTRACTED",
-   "justification": "databricks-lakebase named in databricks-apps/SKILL.md body",
+   "justification": "databricks-apps named in databricks-lakebase/SKILL.md body",
    "status": "accepted"
   },
   {
@@ -61890,19 +61890,19 @@
   {
    "src": "databricks-pipelines",
    "rel": "references",
-   "dst": "read-file",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "read-file named in databricks-pipelines/SKILL.md body",
-   "status": "accepted"
-  },
-  {
-   "src": "databricks-pipelines",
-   "rel": "references",
    "dst": "sharepoint",
    "weight": 1,
    "provenance": "EXTRACTED",
    "justification": "sharepoint named in databricks-pipelines/SKILL.md body",
+   "status": "accepted"
+  },
+  {
+   "src": "databricks-pipelines",
+   "rel": "touches",
+   "dst": "artifact:parquet",
+   "weight": 1,
+   "provenance": "EXTRACTED",
+   "justification": "Columnar table named in databricks-pipelines/SKILL.md",
    "status": "accepted"
   },
   {
@@ -133494,15 +133494,6 @@
   {
    "src": "read-file",
    "rel": "references",
-   "dst": "databricks-pipelines",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "read-file named in databricks-pipelines/SKILL.md body",
-   "status": "accepted"
-  },
-  {
-   "src": "read-file",
-   "rel": "references",
    "dst": "deep-agents-core",
    "weight": 1,
    "provenance": "EXTRACTED",
@@ -138970,6 +138961,15 @@
    "weight": 1,
    "provenance": "EXTRACTED",
    "justification": "run-tests named in context-engineering/SKILL.md body",
+   "status": "accepted"
+  },
+  {
+   "src": "run-tests",
+   "rel": "references",
+   "dst": "coverage-analysis",
+   "weight": 1,
+   "provenance": "EXTRACTED",
+   "justification": "coverage-analysis named in run-tests/SKILL.md body",
    "status": "accepted"
   },
   {
@@ -149149,6 +149149,15 @@
    "weight": 1,
    "provenance": "EXTRACTED",
    "justification": "domain from vault/notes layout",
+   "status": "accepted"
+  },
+  {
+   "src": "setup-matt-pocock-skills",
+   "rel": "references",
+   "dst": "check-pr",
+   "weight": 1,
+   "provenance": "EXTRACTED",
+   "justification": "curated alias of check-pr appears in setup-matt-pocock-skills/SKILL.md",
    "status": "accepted"
   },
   {
