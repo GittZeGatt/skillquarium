@@ -4,11 +4,11 @@
   "skills": 2148,
   "expert_profiles": 503,
   "nodes": 2221,
-  "edges": 15734,
+  "edges": 15732,
   "generic_names_blocked": 32,
   "tier1_edges": 4677,
-  "tier2_edges": 723,
-  "alias_edges": 4462,
+  "tier2_edges": 722,
+  "alias_edges": 4461,
   "discipline_edges": 599,
   "ambiguous_aliases": 34,
   "artifact_edges": 520,
@@ -20,13 +20,13 @@
   "orphan_count": 122,
   "orphan_rate": 0.0568,
   "by_provenance": {
-   "EXTRACTED": 14948,
+   "EXTRACTED": 14946,
    "ASSERTED": 668,
    "INFERRED": 118
   },
   "by_relation": {
    "in_domain": 2148,
-   "references": 12280,
+   "references": 12278,
    "in_discipline": 599,
    "touches": 520,
    "has_step": 69,
@@ -7113,7 +7113,7 @@
    "id": "databricks-jobs",
    "type": "Skill",
    "label": "databricks-jobs",
-   "description": "Develop and deploy Lakeflow Jobs on Databricks via DABs, Python SDK, or the CLI. Use when creating jobs with AI Function tasks, notebooks, Python wheels, SQL, dbt, or pipelines. Invoke BEFORE starting implementation. For configurable compute, also use databricks-serverless.",
+   "description": "Create and update Lakeflow Jobs: tasks, triggers, schedules, parameters, notifications, retries, timeouts, compute, and run-as. Diagnose failed, incorrect, or slow runs and run history. Use for passing results between tasks and task-value size limits, trigger recommendations, Lakeflow integrations, approved remediation plans, and document-processing workflows with native AI Function tasks for parsing, classification, or extraction.",
    "source": "skills/databricks-jobs/SKILL.md",
    "aliases": [
     "databricks jobs"
@@ -15518,7 +15518,7 @@
    "id": "logfire-ui",
    "type": "Skill",
    "label": "logfire-ui",
-   "description": "Open or return Logfire project pages, live views, trace links, and Explore pages in the Codex browser without querying telemetry first. Use this skill when the user asks to \"open in Logfire\", \"show in the live view\", \"open Explore\", \"open the UI\", \"show in Codex\", \"use the browser\", \"give me a link\", or asks for a Logfire GUI/browser/live-view presentation of a project, time range, service, span, trace, log, or filter. If \"show\" or \"view\" wording is ambiguous, ask whether the user wants a UI view or query analysis.",
+   "description": "Open or return Logfire project pages, live views, trace links, and Explore pages without querying telemetry first. Use this skill when the user asks to \"open in Logfire\", \"show in the live view\", \"open Explore\", \"open the UI\", \"show in Codex\", \"use the browser\", \"give me a link\", or asks for a Logfire GUI/browser/live-view presentation of a project, time range, service, span, trace, log, or filter. If \"show\" or \"view\" wording is ambiguous, ask whether the user wants a UI view or query analysis.",
    "source": "skills/logfire-ui/SKILL.md",
    "aliases": [
     "logfire ui"
@@ -33981,15 +33981,6 @@
   {
    "src": "agent-browser",
    "rel": "references",
-   "dst": "logfire-ui",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "agent-browser named in logfire-ui/SKILL.md body",
-   "status": "accepted"
-  },
-  {
-   "src": "agent-browser",
-   "rel": "references",
    "dst": "next-dev-loop",
    "weight": 1,
    "provenance": "EXTRACTED",
@@ -46009,15 +46000,6 @@
    "weight": 1,
    "provenance": "EXTRACTED",
    "justification": "browser-use named in core/SKILL.md body",
-   "status": "accepted"
-  },
-  {
-   "src": "browser-use",
-   "rel": "references",
-   "dst": "logfire-ui",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "browser-use named in logfire-ui/SKILL.md body",
    "status": "accepted"
   },
   {
@@ -61449,10 +61431,28 @@
   {
    "src": "databricks-jobs",
    "rel": "references",
+   "dst": "databricks-pipelines",
+   "weight": 1,
+   "provenance": "EXTRACTED",
+   "justification": "databricks-pipelines named in databricks-jobs/SKILL.md body",
+   "status": "accepted"
+  },
+  {
+   "src": "databricks-jobs",
+   "rel": "references",
    "dst": "databricks-python-sdk",
    "weight": 1,
    "provenance": "EXTRACTED",
    "justification": "databricks-jobs named in databricks-python-sdk/SKILL.md body",
+   "status": "accepted"
+  },
+  {
+   "src": "databricks-jobs",
+   "rel": "references",
+   "dst": "running-dbt-commands",
+   "weight": 1,
+   "provenance": "EXTRACTED",
+   "justification": "running-dbt-commands named in databricks-jobs/SKILL.md body",
    "status": "accepted"
   },
   {
@@ -61867,6 +61867,15 @@
    "weight": 1,
    "provenance": "EXTRACTED",
    "justification": "databricks-pipelines named in databricks-docs/SKILL.md body",
+   "status": "accepted"
+  },
+  {
+   "src": "databricks-pipelines",
+   "rel": "references",
+   "dst": "databricks-jobs",
+   "weight": 1,
+   "provenance": "EXTRACTED",
+   "justification": "databricks-pipelines named in databricks-jobs/SKILL.md body",
    "status": "accepted"
   },
   {
@@ -84028,15 +84037,6 @@
    "status": "accepted"
   },
   {
-   "src": "handoff",
-   "rel": "references",
-   "dst": "logfire-ui",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "handoff referenced in code/link context in logfire-ui/SKILL.md",
-   "status": "accepted"
-  },
-  {
    "src": "hardware-security",
    "rel": "in_domain",
    "dst": "domain:security-auditing",
@@ -93592,33 +93592,6 @@
    "weight": 1,
    "provenance": "EXTRACTED",
    "justification": "domain from vault/notes layout",
-   "status": "accepted"
-  },
-  {
-   "src": "logfire-ui",
-   "rel": "references",
-   "dst": "agent-browser",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "agent-browser named in logfire-ui/SKILL.md body",
-   "status": "accepted"
-  },
-  {
-   "src": "logfire-ui",
-   "rel": "references",
-   "dst": "browser-use",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "browser-use named in logfire-ui/SKILL.md body",
-   "status": "accepted"
-  },
-  {
-   "src": "logfire-ui",
-   "rel": "references",
-   "dst": "handoff",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "handoff referenced in code/link context in logfire-ui/SKILL.md",
    "status": "accepted"
   },
   {
@@ -139207,6 +139180,15 @@
    "status": "accepted"
   },
   {
+   "src": "running-dbt-commands",
+   "rel": "references",
+   "dst": "databricks-jobs",
+   "weight": 1,
+   "provenance": "EXTRACTED",
+   "justification": "running-dbt-commands named in databricks-jobs/SKILL.md body",
+   "status": "accepted"
+  },
+  {
    "src": "runtime-cache",
    "rel": "in_domain",
    "dst": "domain:hosting-edge-platforms",
@@ -174413,6 +174395,7 @@
   "genome-match",
   "git-guardrails-claude-code",
   "grammar-of-graphics-and-declarative-visualization",
+  "handoff",
   "internal-comms",
   "ios-app-intents",
   "ios-simulator-browser",
@@ -174448,7 +174431,6 @@
   "request-refactor-plan",
   "rivet-sdk",
   "rnacentral-skill",
-  "running-dbt-commands",
   "scaffold-exercises",
   "screenshot-cli",
   "setup-local-sdk",
