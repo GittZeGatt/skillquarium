@@ -8,7 +8,7 @@
   "generic_names_blocked": 32,
   "tier1_edges": 4678,
   "tier2_edges": 721,
-  "alias_edges": 4465,
+  "alias_edges": 4463,
   "discipline_edges": 599,
   "ambiguous_aliases": 34,
   "artifact_edges": 520,
@@ -45,7 +45,7 @@
    "id": "academic-paper",
    "type": "Skill",
    "label": "academic-paper",
-   "description": "12-agent academic writing pipeline. 11 modes (full/plan/outline/revision/revision-coach/abstract/lit-review/format-convert/citation-check/disclosure/rebuttal-audit). 6 paper types, 5 citation formats, bilingual abstracts, LaTeX/DOCX-via-Pandoc/PDF output. Style Calibration + Writing Quality Check + Anti-Patterns with IRON RULE markers. Triggers: write paper, academic paper, edit part of my paper, guide my paper, parse reviews, I got reviewer comments, revision roadmap, should we push back, conference rebuttal, grant panel response, audit my rebuttal, check my response draft, AI disclosure, check citations, citation check, check my references, verify references, look over the refs, 寫論文, 學術論文, 引導我寫論文, 審查意見, 我收到審查意見, 修訂路線圖, 評估回覆, 檢查引用, 引用檢查, 檢查參考文獻, 核對文獻, 논문 작성, 초록 작성, 논문 수정, 논문 계획을 도와줘, 심사 의견을 받았어, 심사 의견 반영, 답변서 점검, AI 사용 고지, 인용 확인, 인용 형식 검사, enmendar mi artículo, redactar artículo, guía mi artículo, analizar reseñas, auditar mi respuesta, verificar borrador de respuesta, verificar citas, divulgación de IA.",
+   "description": "12-agent academic writing pipeline. 11 modes (full/plan/outline/revision/revision-coach/abstract/lit-review/format-convert/citation-check/disclosure/rebuttal-audit). 6 paper types, 5 citation formats, bilingual abstracts, LaTeX/DOCX-via-Pandoc/PDF output. Style Calibration + Writing Quality Check + Anti-Patterns. Triggers: write paper, academic paper, edit part of my paper, guide my paper, parse reviews, I got reviewer comments, revision roadmap, should we push back, conference rebuttal, grant panel response, audit my rebuttal, check my response draft, AI disclosure, check citations, citation check, check my references, verify references, look over the refs, 寫論文, 學術論文, 修改論文, 改論文的一段, 引導我寫論文, 審查意見, 我收到審查意見, 修訂路線圖, 評估回覆, 檢查引用, 引用檢查, 檢查參考文獻, 核對文獻, 논문 작성, 초록 작성, 논문 수정, 논문 계획을 도와줘, 심사 의견을 받았어, 심사 의견 반영, 답변서 점검, AI 사용 고지, 인용 확인, 인용 형식 검사, enmendar mi artículo, redactar artículo, guía mi artículo, analizar reseñas, auditar mi respuesta, verificar borrador de respuesta, verificar citas, divulgación de IA.",
    "source": "skills/academic-paper/SKILL.md",
    "aliases": [
     "academic paper"
@@ -23506,7 +23506,7 @@
    "id": "pydantic-ai-harness",
    "type": "Skill",
    "label": "pydantic-ai-harness",
-   "description": "Extend Pydantic AI agents with capabilities from pydantic-ai-harness -- the Coder coding agent, file and shell tools in local or sandboxed workspaces (Modal, E2B, Sprites, smolvm), Code Mode, sub-agents and planning, memory and skills, context compaction, guardrails and spend limits, web research and browsers, hosted SaaS integrations, step persistence, and background agents on Render Workflows. Use when the user mentions pydantic-ai-harness or pydantic_ai_harness, imports a harness capability such as Coder, CodeMode, FileSystem, Shell, SubAgents, Memory, or ToolGuardrail, or wants a Pydantic AI agent that edits files, runs commands or agent-written Python, delegates, remembers, manages long context, stays within limits, or runs model and tool operations as chained Render task runs.",
+   "description": "Extend Pydantic AI agents with capabilities from pydantic-ai-harness -- the Coder coding agent, file and shell tools in local or sandboxed workspaces (Modal, E2B, Render, Sprites, Daytona, boxd, AgentCore, smolvm, BoxLite), Code Mode, sub-agents and planning, model routing, memory and skills, context compaction, guardrails and spend limits, web research and browsers, hosted SaaS integrations, step persistence, and background agents on Render Workflows. Use when the user mentions pydantic-ai-harness or pydantic_ai_harness, imports a harness capability such as Coder, CodeMode, FileSystem, Shell, SubAgents, ModelRouter, Memory, or ToolGuardrail, or wants a Pydantic AI agent that edits files, runs commands or agent-written Python, delegates, routes work between models, remembers, manages long context, stays within limits, or runs model and tool operations as chained Render task runs.",
    "source": "skills/pydantic-ai-harness/SKILL.md",
    "aliases": [
     "pydantic ai harness"
@@ -34170,6 +34170,15 @@
   {
    "src": "agentcore",
    "rel": "references",
+   "dst": "pydantic-ai-harness",
+   "weight": 1,
+   "provenance": "EXTRACTED",
+   "justification": "agentcore named in pydantic-ai-harness/SKILL.md body",
+   "status": "accepted"
+  },
+  {
+   "src": "agentcore",
+   "rel": "references",
    "dst": "twilio-agent-connect",
    "weight": 1,
    "provenance": "EXTRACTED",
@@ -34624,15 +34633,6 @@
    "weight": 1,
    "provenance": "EXTRACTED",
    "justification": "ai-gateway named in cloudflare/SKILL.md body",
-   "status": "accepted"
-  },
-  {
-   "src": "ai-gateway",
-   "rel": "references",
-   "dst": "databricks-apps-python",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "ai-gateway named in databricks-apps-python/SKILL.md body",
    "status": "accepted"
   },
   {
@@ -60612,15 +60612,6 @@
   {
    "src": "databricks-apps-python",
    "rel": "references",
-   "dst": "ai-gateway",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "ai-gateway named in databricks-apps-python/SKILL.md body",
-   "status": "accepted"
-  },
-  {
-   "src": "databricks-apps-python",
-   "rel": "references",
    "dst": "databricks-app-design",
    "weight": 1,
    "provenance": "EXTRACTED",
@@ -62308,15 +62299,6 @@
    "weight": 1,
    "provenance": "EXTRACTED",
    "justification": "databricks-zerobus-ingest named in databricks-lakeflow-connect/SKILL.md body",
-   "status": "accepted"
-  },
-  {
-   "src": "databricks-zerobus-ingest",
-   "rel": "references",
-   "dst": "identity-federation",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "identity-federation named in databricks-zerobus-ingest/SKILL.md body",
    "status": "accepted"
   },
   {
@@ -74665,6 +74647,15 @@
    "weight": 1,
    "provenance": "EXTRACTED",
    "justification": "firecrawl-search named in firecrawl/SKILL.md body",
+   "status": "accepted"
+  },
+  {
+   "src": "firecrawl",
+   "rel": "references",
+   "dst": "pydantic-ai-harness",
+   "weight": 1,
+   "provenance": "EXTRACTED",
+   "justification": "firecrawl named in pydantic-ai-harness/SKILL.md body",
    "status": "accepted"
   },
   {
@@ -87310,15 +87301,6 @@
    "weight": 1,
    "provenance": "EXTRACTED",
    "justification": "cloud-k8s named in identity-federation/SKILL.md body",
-   "status": "accepted"
-  },
-  {
-   "src": "identity-federation",
-   "rel": "references",
-   "dst": "databricks-zerobus-ingest",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "identity-federation named in databricks-zerobus-ingest/SKILL.md body",
    "status": "accepted"
   },
   {
@@ -129768,6 +129750,15 @@
   {
    "src": "pydantic-ai-harness",
    "rel": "references",
+   "dst": "agentcore",
+   "weight": 1,
+   "provenance": "EXTRACTED",
+   "justification": "agentcore named in pydantic-ai-harness/SKILL.md body",
+   "status": "accepted"
+  },
+  {
+   "src": "pydantic-ai-harness",
+   "rel": "references",
    "dst": "alerting-irm",
    "weight": 1,
    "provenance": "EXTRACTED",
@@ -129781,6 +129772,15 @@
    "weight": 1,
    "provenance": "EXTRACTED",
    "justification": "building-pydantic-ai-agents named in pydantic-ai-harness/SKILL.md body",
+   "status": "accepted"
+  },
+  {
+   "src": "pydantic-ai-harness",
+   "rel": "references",
+   "dst": "firecrawl",
+   "weight": 1,
+   "provenance": "EXTRACTED",
+   "justification": "firecrawl named in pydantic-ai-harness/SKILL.md body",
    "status": "accepted"
   },
   {
