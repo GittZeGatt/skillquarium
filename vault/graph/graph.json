@@ -6,9 +6,9 @@
   "nodes": 2221,
   "edges": 15733,
   "generic_names_blocked": 32,
-  "tier1_edges": 4680,
+  "tier1_edges": 4679,
   "tier2_edges": 721,
-  "alias_edges": 4465,
+  "alias_edges": 4464,
   "discipline_edges": 599,
   "ambiguous_aliases": 34,
   "artifact_edges": 519,
@@ -65097,7 +65097,7 @@
    "dst": "reverse-skill-router",
    "weight": 1,
    "provenance": "EXTRACTED",
-   "justification": "reverse-skill-router named in diagram-generator/SKILL.md body",
+   "justification": "diagram-generator named in reverse-skill-router/SKILL.md body",
    "status": "accepted"
   },
   {
@@ -137925,7 +137925,7 @@
    "dst": "diagram-generator",
    "weight": 1,
    "provenance": "EXTRACTED",
-   "justification": "reverse-skill-router named in diagram-generator/SKILL.md body",
+   "justification": "diagram-generator named in reverse-skill-router/SKILL.md body",
    "status": "accepted"
   },
   {
